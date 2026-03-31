@@ -1,0 +1,101 @@
+# Doxyfile for SimpleGFX Library
+# Generate HTML documentation with: doxygen
+
+#---------------------------------------------------------------------------
+# Project related configuration
+#---------------------------------------------------------------------------
+PROJECT_NAME           = "SimpleGFX"
+PROJECT_NUMBER         = 1.0
+PROJECT_BRIEF          = "Simple Graphics Library for C Programming Education"
+OUTPUT_DIRECTORY       = docs
+CREATE_SUBDIRS         = NO
+STRIP_FROM_PATH        =
+STRIP_FROM_INC_PATH    =
+
+#---------------------------------------------------------------------------
+# Input configuration
+#---------------------------------------------------------------------------
+INPUT                  = gfx/simplegfx.h \
+                         gfx/simplegfx.c \
+                         README.md \
+                         API-QUICK-REF.md \
+                         doxygen/EXAMPLES.md \
+                         simple.c \
+                         circle-rgb.c \
+                         line-rgb.c \
+                         m-plotting-points.c \
+                         m-linear-equation.c \
+                         m-circle.c \
+                         m-rectangle.c \
+                         m-triangle.c \
+                         m-parabola.c \
+                         m-sine-wave.c \
+                         m-square-grid.c \
+                         m-ellipse.c \
+                         m-star.c \
+                         m-hexagon.c \
+                         m-spiral-rgb.c
+FILE_PATTERNS          = *.h *.c *.md
+RECURSIVE              = NO
+USE_MDFILE_AS_MAINPAGE = README.md
+
+#---------------------------------------------------------------------------
+# Output configuration
+#---------------------------------------------------------------------------
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+HTML_OUTPUT            = .
+HTML_FILE_EXTENSION    = .html
+
+# Doxygen Awesome CSS Theme
+HTML_EXTRA_STYLESHEET  = doxygen/css/doxygen-awesome.css \
+                         doxygen/css/doxygen-awesome-sidebar-only.css \
+                         doxygen/css/custom.css
+HTML_COLORSTYLE_HUE    = 209
+HTML_COLORSTYLE_SAT    = 255
+HTML_COLORSTYLE_GAMMA  = 113
+
+#---------------------------------------------------------------------------
+# Documentation extraction
+#---------------------------------------------------------------------------
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = NO
+EXTRACT_STATIC         = YES
+EXTRACT_LOCAL_CLASSES  = NO
+
+#---------------------------------------------------------------------------
+# Appearance
+#---------------------------------------------------------------------------
+SHOW_FILES             = YES
+SHOW_INCLUDE_FILES     = YES
+INLINE_INFO            = YES
+SORT_MEMBER_DOCS       = YES
+SORT_BRIEF_DOCS        = YES
+GENERATE_TREEVIEW      = YES
+DISABLE_INDEX          = NO
+
+#---------------------------------------------------------------------------
+# Preprocessing
+#---------------------------------------------------------------------------
+ENABLE_PREPROCESSING   = YES
+MACRO_EXPANSION        = NO
+EXPAND_ONLY_PREDEF     = NO
+PREDEFINED             = _WIN32 \
+                         __linux__
+
+#---------------------------------------------------------------------------
+# Warnings and errors
+#---------------------------------------------------------------------------
+QUIET                  = NO
+WARNINGS               = YES
+WARN_IF_UNDOCUMENTED   = YES
+WARN_IF_DOC_ERROR      = YES
+WARN_NO_PARAMDOC       = YES
+
+#---------------------------------------------------------------------------
+# Diagram generation (disabled to avoid graphviz/dot dependency)
+#---------------------------------------------------------------------------
+HAVE_DOT               = NO
+CLASS_DIAGRAMS         = NO
+CALL_GRAPH             = NO
+CALLER_GRAPH           = NO
