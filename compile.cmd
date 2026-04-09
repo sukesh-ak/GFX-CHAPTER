@@ -21,6 +21,23 @@ for %%f in (*.c) do (
     )
 )
 
+echo.
+echo Compiling math-samples...
+echo ========================
+
+REM Loop through all .c files in math-samples directory
+for %%f in (math-samples\*.c) do (
+    echo Compiling %%f...
+
+    gcc "%%f" gfx/simplegfx.c -I. -o "output/%%~nf" -lX11 -lm
+
+    if errorlevel 1 (
+        echo   X Failed to compile %%f
+    ) else (
+        echo   + output/%%~nf
+    )
+)
+
 echo ========================
 echo Compilation complete! Executables are in the output/ directory.
 pause

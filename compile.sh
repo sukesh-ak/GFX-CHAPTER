@@ -27,5 +27,28 @@ for file in *.c; do
     fi
 done
 
+echo ""
+echo "Compiling math-samples..."
+echo "========================"
+
+# Loop through all .c files in math-samples directory
+for file in math-samples/*.c; do
+    # Skip if no .c files found
+    [ -f "$file" ] || continue
+
+    # Get filename without extension
+    basename="$(basename "${file%.c}")"
+
+    echo "Compiling $file..."
+
+    gcc "$file" gfx/simplegfx.c -I. -o "output/$basename" -lX11 -lm
+
+    if [ $? -eq 0 ]; then
+        echo "  ✓ output/$basename"
+    else
+        echo "  ✗ Failed to compile $file"
+    fi
+done
+
 echo "========================"
 echo "Compilation complete! Executables are in the output/ directory."

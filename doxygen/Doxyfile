@@ -23,18 +23,18 @@ INPUT                  = gfx/simplegfx.h \
                          simple.c \
                          circle-rgb.c \
                          line-rgb.c \
-                         m-plotting-points.c \
-                         m-linear-equation.c \
-                         m-circle.c \
-                         m-rectangle.c \
-                         m-triangle.c \
-                         m-parabola.c \
-                         m-sine-wave.c \
-                         m-square-grid.c \
-                         m-ellipse.c \
-                         m-star.c \
-                         m-hexagon.c \
-                         m-spiral-rgb.c
+                         math-samples/m-plotting-points.c \
+                         math-samples/m-linear-equation.c \
+                         math-samples/m-circle.c \
+                         math-samples/m-rectangle.c \
+                         math-samples/m-triangle.c \
+                         math-samples/m-parabola.c \
+                         math-samples/m-sine-wave.c \
+                         math-samples/m-square-grid.c \
+                         math-samples/m-ellipse.c \
+                         math-samples/m-star.c \
+                         math-samples/m-hexagon.c \
+                         math-samples/m-spiral-rgb.c
 FILE_PATTERNS          = *.h *.c *.md
 RECURSIVE              = NO
 USE_MDFILE_AS_MAINPAGE = README.md
